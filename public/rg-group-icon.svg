@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">RG Group</title>
+  <desc id="desc">Schwarzes RG Group App-Icon mit silbernem Rand</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#202228"/>
+      <stop offset="0.42" stop-color="#08090b"/>
+      <stop offset="1" stop-color="#17191e"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.18" stop-color="#9298a0"/>
+      <stop offset="0.52" stop-color="#e1e4e8"/>
+      <stop offset="0.78" stop-color="#70767f"/>
+      <stop offset="1" stop-color="#c7cbd0"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe4a1"/>
+      <stop offset="0.3" stop-color="#d6ae57"/>
+      <stop offset="0.7" stop-color="#a97925"/>
+      <stop offset="1" stop-color="#e8c574"/>
+    </linearGradient>
+    <radialGradient id="shine" cx="50%" cy="8%" r="86%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".19"/>
+      <stop offset=".3" stop-color="#bfc5cc" stop-opacity=".05"/>
+      <stop offset=".8" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect x="18" y="18" width="476" height="476" rx="96" fill="none" stroke="url(#silver)" stroke-width="14"/>
+  <rect x="39" y="39" width="434" height="434" rx="77" fill="url(#shine)"/>
+  <text x="256" y="270" text-anchor="middle" fill="url(#gold)" font-family="Georgia, 'Times New Roman', serif" font-size="180" font-weight="700">RG</text>
+  <path d="M116 344H396" stroke="url(#gold)" stroke-width="3" opacity=".95"/>
+  <text x="256" y="390" text-anchor="middle" fill="#dfe2e6" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="600" letter-spacing="26">GROUP</text>
+</svg>

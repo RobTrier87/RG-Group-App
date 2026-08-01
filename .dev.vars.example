@@ -1,0 +1,14 @@
+# Nur als Namensvorlage kopieren. Niemals echte Werte committen oder im Chat
+# teilen. `.dev.vars` bleibt lokal und ist durch `.gitignore` ausgeschlossen.
+DROPBOX_APP_KEY=
+DROPBOX_APP_SECRET=
+# Base64-kodierte 32 Zufallsbytes für AES-256-GCM.
+INTEGRATION_ENCRYPTION_KEY=
+
+# Serverseitige KI-Funktionen: Assistent, Transkription und Belegextraktion.
+OPENAI_API_KEY=
+
+# Web-Push; private Werte ausschließlich als Runtime-Secrets hinterlegen.
+VAPID_PUBLIC_KEY=
+VAPID_PRIVATE_KEY=
+VAPID_SUBJECT=mailto:admin@example.invalid
